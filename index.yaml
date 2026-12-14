@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   redis-operator:
   - apiVersion: v2
+    appVersion: v0.1.64
+    created: "2026-12-14T07:38:26.193820993Z"
+    description: A Helm chart for https://github.com/sap/redis-operator
+    digest: 14a5a2d3eeb86b1083c8d6a8d5b240ac4ea63ce4fb0c0b3e61e7e593e35c21ac
+    name: redis-operator
+    type: application
+    urls:
+    - https://github.com/SAP/redis-operator-helm/releases/download/0.1.76/redis-operator-0.1.76.tgz
+    version: 0.1.76
+  - apiVersion: v2
     appVersion: v0.1.63
     created: "2026-12-07T07:30:35.663864348Z"
     description: A Helm chart for https://github.com/sap/redis-operator
@@ -761,4 +771,4 @@ entries:
     urls:
     - https://github.com/SAP/redis-operator-helm/releases/download/0.1.0/redis-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-07T07:30:35.66228976Z"
+generated: "2026-12-14T07:38:26.192617486Z"
